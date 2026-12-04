@@ -30,9 +30,11 @@
           default = pkgs.mkShellNoCC {
             packages = with pkgs; [
               cabal-install
-              ghc
+              (haskellPackages.ghcWithPackages (haskellPackages: [
+                haskellPackages.split
+              ]))
               haskell-language-server
-	          haskellPackages.hoogle
+              haskellPackages.hoogle
               self.formatter.${system}
             ];
           };

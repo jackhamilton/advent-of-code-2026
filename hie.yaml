@@ -1,0 +1,9 @@
+cradle:
+  direct:
+    arguments:
+      - -package
+      - Cabal
+      - -package
+      - containers
+      - -package
+      - split
